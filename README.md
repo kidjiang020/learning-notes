@@ -21,3 +21,7 @@ Learning in public. This repo is a running log of things I pick up about tools a
 Writing things down is the only way I remember them.
 # learning-notes
 Running log of things I learn about tools and automation.
+
+## 2026-12-27
+- 记一个小习惯：新工具先看官方文档的快速开始，比到处搜教程省时间。
+- 笔记写短一点，之后才愿意回来看。
