@@ -28,3 +28,6 @@ Running log of things I learn about tools and automation.
 
 ## 2026-12-30 学习记录
 - 把自动化脚本的日志按天拆分后，排查问题先看当天那份，找报错快了不少。
+
+## 2027-01-02
+- 学习记录：试着用 shell 别名把几个常用命令缩短，记下来免得下次又忘。
